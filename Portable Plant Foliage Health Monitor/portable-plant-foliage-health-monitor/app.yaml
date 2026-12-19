@@ -1,0 +1,6 @@
+name: Portable Plant Foliage Health Monitor
+description: Control each Arduino UNO Q pin through a visual UI
+ports: []
+bricks:
+- arduino:web_ui: {}
+icon: 📌
